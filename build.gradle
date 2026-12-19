@@ -89,19 +89,19 @@ tasks.register('installLocalGitHook', Copy) {
 	into { new File(rootProject.rootDir, '.git/hooks') }
 	filePermissions {
 		user {
-			read=true
-			write=true
-			execute=true
+			read =true
+			write =true
+			execute =true
 		}
 		group {
-			read=true
-			write=true
-			execute=true
+			read =true
+			write =true
+			execute =true
 		}
 		other {
-			read=true
-			write=false
-			execute=true
+			read =true
+			write =false
+			execute =true
 		}
 	}
 
@@ -109,19 +109,19 @@ tasks.register('installLocalGitHook', Copy) {
 	into { new File(rootProject.rootDir, '.git/hooks') }
 	filePermissions {
 		user {
-			read=true
-			write=true
-			execute=true
+			read =true
+			write =true
+			execute =true
 		}
 		group {
-			read=true
-			write=true
-			execute=true
+			read =true
+			write =true
+			execute =true
 		}
 		other {
-			read=true
-			write=false
-			execute=true
+			read =true
+			write =false
+			execute =true
 		}
 	}
 }
@@ -150,7 +150,7 @@ spotless {
 	}
 	format 'styling', {
 		target '.vscode/**/*.json', 'src/**/*.json', 'src/**/*.yaml', 'src/**/*.yml', 'compose.yml', '.mvn/**/*.xml',
-		'src/**/*.xml'
+				'src/**/*.xml'
 		prettier(['prettier': '^3', '@prettier/plugin-xml': '^3'])
 		.config(['printWidth': 120, 'plugins': ['@prettier/plugin-xml']]).npmInstallCache()
 		trimTrailingWhitespace()
